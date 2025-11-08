@@ -1,14 +1,4 @@
-# Reddit Project Team 08
-
-## Website
-[https://williamchu.georgetown.domains/6000project/](https://williamchu.georgetown.domains/6000project/)
-
-
-## Group Members
-- Jingda Yang - [jy736@georgetown.edu](mailto:jy736@georgetown.edu)
-- Wendi Chu - [wc777@georgetown.edu](mailto:wc777@georgetown.edu)
-- Haiyu Xiao - [hx111@georgetown.edu](mailto:hx111@georgetown.edu)
-- Tingsong Li - [tl864@georgetown.edu](mailto:tl864@georgetown.edu)
+# Reddit Project
 
 
 ## Project Overview
